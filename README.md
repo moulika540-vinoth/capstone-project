@@ -1,6 +1,9 @@
 # Smart Study Planner
 MERN app to plan study sessions, see reminders and track daily progress.
 
+## Live Link
+Live link: https://capstone-project-1-y4y2.onrender.com
+
 ## Features
 Register/login/logout, add/view/edit/delete sessions, complete/pending toggle, Due Now and Overdue labels, daily progress, private data per user.
 
